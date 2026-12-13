@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>AI-briefing</title>
+<atom:link href="https://wendellkuling.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+<link>https://wendellkuling.github.io/ai-briefing/</link>
+<language>nl</language>
+<description>Dagelijkse Nederlandstalige briefing over AI-nieuws en wat het betekent voor retail. Gemaakt met AI: script door Claude, stemmen door Gemini TTS.</description>
+<itunes:summary>Dagelijkse Nederlandstalige briefing over AI-nieuws en wat het betekent voor retail. Gemaakt met AI: script door Claude, stemmen door Gemini TTS.</itunes:summary>
+<itunes:author>AI-briefing</itunes:author>
+<itunes:owner><itunes:name>AI-briefing</itunes:name><itunes:email>wkuling@gmail.com</itunes:email></itunes:owner>
+<itunes:image href="https://wendellkuling.github.io/ai-briefing/artwork.jpg"/>
+<image><url>https://wendellkuling.github.io/ai-briefing/artwork.jpg</url><title>AI-briefing</title><link>https://wendellkuling.github.io/ai-briefing/</link></image>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<lastBuildDate>Sun, 13 Dec 2026 17:51:31 +0000</lastBuildDate>
+<item>
+<title>Welkom bij de AI-briefing</title>
+<description>Introductie: waar deze dagelijkse AI-briefing over gaat. Vanaf maandag 14 december elke werkdag een nieuwe aflevering.</description>
+<guid isPermaLink="false">ai-briefing-welkom</guid>
+<pubDate>Sun, 13 Dec 2026 20:00:00 +0100</pubDate>
+<enclosure url="https://wendellkuling.github.io/ai-briefing/welkom.mp3" length="99056" type="audio/mpeg"/>
+<itunes:duration>0:06</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
