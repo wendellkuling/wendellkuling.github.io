@@ -14,7 +14,44 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Sun, 13 Dec 2026 17:52:59 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:58:20 +0000</lastBuildDate>
+<item>
+<title>ma 14 dec 2026 — Agents met een eigen identiteit, definities als brein en leren met AI</title>
+<description>Bronnen van deze aflevering
+
+Google rolt Gemini agent en minis wereldwijd uit
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: Gemini agent wereldwijd voor zakelijke klanten; team-minis krijgen een eigen bedrijfsidentiteit, één beheerconsole voor agents, modellen en kosten, en ook Claude- en (binnenkort) OpenAI-modellen.
+- Bronnen: Google Cloud blog, Thomas Kurian — What&#x27;s new in Gemini agent (Japanse versie, 10 dec 2026) — https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent; SiliconANGLE, Google just unleashed Gemini agent (9 dec 2026) — https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/
+
+Databricks: de definities van het bedrijf winnen
+- Pijler: Fundament 4 · Institutional intelligence
+- Kern: Genie-context engines als verpakte ontologie met eigen definities van de klant, een zoekmodel als hulpagent, en Anthropic&#x27;s les dat definities zonder eigenaar binnen een maand verouderen (95% naar 65%).
+- Bronnen: Databricks, Databricks Launches Genie for Financial Services (10 dec 2026) — https://www.databricks.com/company/newsroom/press-releases/databricks-launches-genie-financial-services; Let&#x27;s Data Science, Databricks introduces Instructed-Retriever-2 (11 dec 2026) — https://letsdatascience.com/news/databricks-introduces-instructed-retriever-2-search-model-fo-7ee99763; Anthropic, How Anthropic enables self-service data analytics with Claude (3 jun 2026) — https://claude.com/blog/how-anthropic-enables-self-service-data-analytics-with-claude
+- Niet herleid: prestatie- en snelheidscijfers van Instructed Retriever 2 (Databricks-blog niet gelezen; cijfers uit Databricks&#x27; eigen tests via berichtgeving)
+
+Andrew Ng: AI-chatbots zijn slecht voor leren
+- Pijler: Pijler 1 · Worker enablement
+- Kern: Wie AI laat denken leert minder; studies tonen +48% bij oefenen maar −17% op het examen, en bij Anthropic 50% vs 67% op een toets, afhankelijk van hoe AI wordt gebruikt.
+- Bronnen: Andrew Ng, brief in The Batch (11 dec 2026) — https://www.deeplearning.ai/the-batch/; Wharton, Without Guardrails, Generative AI Can Harm Education (2024) — https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/; Anthropic, How AI assistance impacts the formation of coding skills (29 jan 2026) — https://www.anthropic.com/research/AI-assistance-coding-skills
+
+Analyse-agents laten zich sturen door irrelevante details
+- Pijler: Fundament 5 · Firm infrastructure + Pijler 2 · End-to-end rewiring
+- Kern: 3.200 agent-runs op dezelfde minimumloondata gaven sterk uiteenlopende uitkomsten; alleen al een agentnaam met &quot;negatief&quot; duwde de schattingen negatief.
+- Bronnen: Scott Cunningham, New paper alert: understanding the econometric decisions of AI agents with intentional and unintentional primes (11 dec 2026) — https://causalinf.substack.com/p/new-paper-alert-understanding-the
+- Niet herleid: het paper zelf (geen openbare link gevonden); feiten uit de toelichting van de auteur
+
+Walmart laat agents boodschappen doen met een eigen limiet
+- Pijler: Pijler 3 · Reimagination
+- Kern: Agentprofielen met bestedingslimiet en beperkte toegang voor externe agents; Walmart-top bevestigt begin december de koers.
+- Bronnen: Walmart, Making It Possible for Agents to Shop on Behalf of Customers (21 okt 2026) — https://corporate.walmart.com/news/2026/10/Making-It-Possible-for-Agents-to-Shop-on-Behalf-of-Customers; TheStreet via Yahoo Finance, Walmart lets AI agents spend your money, within limits (5 dec 2026) — https://finance.yahoo.com/technology/ai/articles/walmart-lets-ai-agents-spend-160700278.html
+- Niet herleid: uitspraken van John Furner (1 dec) en Seth Dallaire (2 dec) op investeerdersconferenties, bekend via berichtgevi</description>
+<guid isPermaLink="false">ai-briefing-2026-12-14</guid>
+<pubDate>Mon, 14 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1FrlgAtwfR57zZ1T2ognCHfe0zNbYbJVw&amp;export=download&amp;confirm=t" length="6986924" type="audio/mpeg"/>
+<itunes:duration>14:33</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Welkom bij de AI-briefing</title>
 <description>Introductie: waar deze dagelijkse AI-briefing over gaat. Vanaf maandag 14 december elke werkdag een nieuwe aflevering.</description>
