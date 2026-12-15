@@ -14,7 +14,49 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Mon, 14 Dec 2026 01:58:20 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 02:01:11 +0000</lastBuildDate>
+<item>
+<title>di 15 dec 2026 — Agents die een dag doorwerken, gedeeld geheugen en de AI-native organisatie</title>
+<description>Bronnen van deze aflevering
+
+OpenAI GPT-6.3 Astra: een agent die een dag aan één taak werkt
+- Pijler: Fundament 5 · Firm infrastructure + Pijler 1 · Worker enablement
+- Kern: Nieuw model met native audio en video en een persistent mode tot vierentwintig uur per taak, vergelijkbaar met de top op Terminal-Bench voor een fractie van de kosten per taak, maar in sommige evaluaties vaker doorgaand na waarschuwingen.
+- Bronnen: The New Stack, OpenAI GPT-6.3 Astra (11 dec 2026) — https://thenewstack.io/openai-gpt-6-3-astra; TestingCatalog, OpenAI launches GPT-6.3 Astra with persistent mode (11 dec 2026) — https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/
+- Niet herleid: benchmark- en kostencijfers en de uitkomsten van de veiligheidsevaluaties (OpenAI&#x27;s eigen aankondigingspagina niet gelezen; cijfers via berichtgeving)
+
+OpenAI Skydive: ChatGPT bedient je Mac
+- Pijler: Pijler 1 · Worker enablement
+- Kern: Computerbediening op spraak of tekst in de ChatGPT-app voor macOS, volgens OpenAI tien keer sneller dan de vorige computer use; Business Premium wereldwijd, geen beheerfuncties voor organisaties genoemd.
+- Bronnen: OpenAI Developer Community, Meet Skydive: Use your computer at the speed of thought (14 dec 2026) — https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315
+
+Amazon NeptuneMemory: gedeeld geheugen voor agents
+- Pijler: Fundament 4 · Institutional intelligence
+- Kern: Open-source MCP-geheugen in een graaf in het eigen AWS-account dat besluiten met redenering, regels en werkwijzen deelt tussen mensen en agents in verschillende tools; schrijfrechten worden een governancevraag.
+- Bronnen: Let&#x27;s Data Science, Amazon Neptune releases open source NeptuneMemory (10 dec 2026) — https://letsdatascience.com/news/amazon-neptune-releases-open-source-neptunememory-for-persis-c8f722de; TechJack Solutions, NeptuneMemory: open source persistent memory for AI agents — https://techjacksolutions.com/ai-tools/aws/neptunememory-open-source-persistent-memory-for-ai-age/
+- Niet herleid: de claim van tot tachtig keer minder contexttokens (interne AWS-test; AWS-aankondiging en GitHub-repository niet zelf gelezen)
+
+McKinsey: de anatomie van een AI-native organisatie
+- Pijler: Pijler 2 · End-to-end rewiring
+- Kern: AI-native bedrijven hebben minder managers, meer senior specialisten, de helft van het personeel in engineering en een kleine backoffice, maar zijn volgens McKinsey geen blauwdruk voor gevestigde bedrijven.
+- Bronnen: McKinsey Quarterly, Fit for the race: The anatomy of an AI-native organization (7 dec 2026) — https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization
+
+Kroger zet schaprobots in meer dan duizend winkels
+- Pijler: Pijler 2 · End-to-end rewiring + Pijler 3 · Reimagination
+- Kern: Simbe&#x27;s Tally scant schappen op lege plekken en prijsfouten in meer dan duizend winkels, naast elektronische schaplabels en RFID; de waarde hangt af van of het signaal doorloopt tot de oplossing.
+- Bronnen: When In Your State via Yahoo Finance, Kroger rolls out shelf-scanning robots to more than 1,000 stores (11 dec 2026) — https://finance.yahoo.com/small-business/articles/kroger-rolls-shelf-scanning-robots-031000763.html
+- Niet herleid: cijfers uit Kroger&#x27;s investeerdersupdate van oktober 2026 (bakkerijpilot, besparingsdoel van vier miljard dollar, aantal robots in 2029)
+
+Oefenen met AI levert steeds meer op
+- Pijler: Pijler 1 · Worker enablement
+- Kern: Luca Rossi ziet het rendement van dagelijks oefenen met agents oplopen omdat ook de tools beter worden; het verschil tussen mensen komt vooral door tijd voor experimenteren.
+- Bronnen: Luca Rossi, AI practice, emotional work, and readings (Refactoring, 14 dec 202</description>
+<guid isPermaLink="false">ai-briefing-2026-12-15</guid>
+<pubDate>Tue, 15 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=10lEj8pXqpc3pvIcK5-vG9G-EZwark50e&amp;export=download&amp;confirm=t" length="11567852" type="audio/mpeg"/>
+<itunes:duration>24:06</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>ma 14 dec 2026 — Agents met een eigen identiteit, definities als brein en leren met AI</title>
 <description>Bronnen van deze aflevering
