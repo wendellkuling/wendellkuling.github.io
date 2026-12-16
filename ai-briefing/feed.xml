@@ -14,7 +14,45 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Tue, 15 Dec 2026 02:01:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 01:59:34 +0000</lastBuildDate>
+<item>
+<title>wo 16 dec 2026 — Waar AI echt landt, shoppende agents en wie de tokenrekening betaalt</title>
+<description>Bronnen van deze aflevering
+
+Anthropic Economic Index: gebruik verspreidt zich
+- Pijler: Pijler 1 · Worker enablement + Fundament 4 · Institutional intelligence
+- Kern: Anthropic publiceert de index voortaan maandelijks; het gebruik van Claude spreidt zich over meer taken en beroepen, volgt per land steeds meer het inkomen, en Claude Code wordt steeds vaker voor rapporten en analyses gebruikt.
+- Bronnen: Anthropic, Anthropic Economic Index data release: December 2026 (15 dec 2026) — https://www.anthropic.com/research/economic-index-data-release-december-2026
+
+Google Cloud: retailers zetten shoppingagents in
+- Pijler: Pijler 3 · Reimagination + Pijler 2 · End-to-end rewiring
+- Kern: Google Cloud beschrijft hoe retailers als Albertsons, Macy&#x27;s, Michaels, THG en Wayfair Gemini-agents inzetten voor apotheek, kwaliteitscontrole en winkelen, met eigen cijfers van retailers en Google en zonder toelichting op de meetmethode.
+- Bronnen: Google Cloud, 12 Days of Agentic Shopping: How Global Retailers Use Google Cloud&#x27;s Gemini for Customer Experience to Reinvent the Holiday Customer Journey (15 dec 2026) — https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html
+- Niet herleid: de details per retailer zijn uit het persbericht overgenomen zoals samengevat bij het ophalen; niet bij de retailers zelf gecontroleerd
+
+Costco: verkeer uit AI-assistenten groeit en converteert beter
+- Pijler: Pijler 3 · Reimagination
+- Kern: Costco meldt voor het tweede kwartaal op rij meer dan honderd procent groei van websiteverkeer uit AI-assistenten met de hoogste conversie, zonder basiscijfer; productpagina&#x27;s worden geoptimaliseerd voor taalmodellen.
+- Bronnen: AIM Media House, AI is sending Costco triple-digit traffic and it converts better than humans (11 dec 2026) — https://aimmediahouse.com/retail/ai-is-sending-costco-triple-digit-traffic-and-it-converts-better-than-humans; Whatnow, A major U.S. retailer is getting its highest-converting website traffic from an unexpected source (9 nov 2026) — https://www.whatnow.com/news/retail/a-major-u-s-retailer-is-getting-its-highest-converting-website-traffic-from-an-unexpected-source/
+- Niet herleid: de citaten van financieel directeur Gary Millerchip (transcript van de kwartaalpresentaties niet zelf gelezen)
+
+DeepSeek: open model dat je computer bedient
+- Pijler: Fundament 5 · Firm infrastructure + Pijler 1 · Worker enablement
+- Kern: DeepSeek V4.1-Flash-1214 voegt parallelle toolaanroepen en betere computerbediening op de achtergrond toe, met open gewichten; volgens DeepSeek nog een gat met de beste gesloten modellen.
+- Bronnen: DeepSeek, DeepSeek-V4.1-Flash-1214 Release (14 dec 2026) — https://api-docs.deepseek.com/news/news261214/
+- Niet herleid: de MIT-licentie en benchmarkscores (licentie niet op de aankondiging vermeld, scores alleen in afbeeldingen)
+
+AI-budgetten per medewerker en het meten van tokenkosten
+- Pijler: Fundament 5 · Firm infrastructure + Pijler 1 · Worker enablement
+- Kern: Bedrijven als Uber en Apple begrenzen het AI-gebruik per medewerker; Splunk&#x27;s open-source Token Meter meet per sessie wat coding agents kosten en waar het goedkoper kan.
+- Bronnen: Bloomberg via Bloomberg Law, Uber Caps Usage of AI Tools Like Claude Code to Manage Costs (2 jun 2026) — https://news.bloomberglaw.com/artificial-intelligence/uber-caps-usage-of-ai-tools-like-claude-code-to-cut-costs-1; Fast Company, Apple is slashing AI budgets (5 nov 2026) — https://fastcompany.com/91636592/apple-is-slashing-ai-budgets-the-latest-company-to-do-so; Splunk, Token Meter — https://github.com/splunk/token-meter
+- Niet herleid: de budgetten van Salesforce en Tesla (via secundaire berichtgeving); de b</description>
+<guid isPermaLink="false">ai-briefing-2026-12-16</guid>
+<pubDate>Wed, 16 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1elQ-_iZ1h6Iu-9G3k3bqgHWHrY_QspSJ&amp;export=download&amp;confirm=t" length="11525228" type="audio/mpeg"/>
+<itunes:duration>24:01</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>di 15 dec 2026 — Agents die een dag doorwerken, gedeeld geheugen en de AI-native organisatie</title>
 <description>Bronnen van deze aflevering
