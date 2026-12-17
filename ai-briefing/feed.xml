@@ -14,7 +14,39 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Wed, 16 Dec 2026 01:59:34 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 02:02:54 +0000</lastBuildDate>
+<item>
+<title>do 17 dec 2026 — Een gedeelde kennislaag, wie beslist er, en de kosten per taak</title>
+<description>Bronnen van deze aflevering
+
+Databricks Unity Ontology: één kennislaag voor alle agents
+- Pijler: Fundament 4 · Institutional intelligence
+- Kern: Databricks brengt Unity Ontology uit, een open, beheerde contextlaag in Unity Catalog die via MCP en API voor agents van elke leverancier beschikbaar is, en haalt vier miljard dollar op bij een omzet op jaarbasis van meer dan acht miljard dollar.
+- Bronnen: Databricks, Databricks Introduces Unity Ontology: Open, Governed Context Every Business Can Own (16 dec 2026) — https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every; Databricks, Databricks Surpasses $8 Billion Revenue Run-Rate, Growing &gt;70% Year-Over-Year (16 dec 2026) — https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year
+- Niet herleid: de details van de benchmark (91% tegen 45% en 58%, minder dan de helft van de tokens); de Databricks-blog met de testopzet kon niet worden gelezen
+
+McKinsey: wie is verantwoordelijk voor AI-beslissingen in het assortiment?
+- Pijler: Pijler 2 · End-to-end rewiring
+- Kern: Maura Goldrick (McKinsey) legt het MIT-raamwerk van ambiguïteit en risico op merchandising: weinig risico voor het bedrijf maar veel voor de individuele categoriemanager, dus geleidelijk van rapporteren via aanbevelen naar automatiseren.
+- Bronnen: McKinsey Quarterly, Re:think: Who&#x27;s accountable for AI&#x27;s merchandising decisions? (Maura Goldrick, 16 dec 2026) — https://www.mckinsey.com/quarterly/rethink; MIT Sloan, A framework for determining when AI can make decisions (22 sep 2026) — https://mitsloan.mit.edu/ideas-made-to-matter/a-framework-determining-when-ai-can-make-decisions
+
+Goedkoper per token, duurder per taak
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Barr Moses betoogt dat kosten per afgeronde taak de juiste maat zijn; GPT-6.3 Astra kost bij dezelfde tokenprijs van negenendertig cent tot ruim achttien dollar per taak, afhankelijk van het denkniveau.
+- Bronnen: Barr Moses, When Cheaper Per Token Means More Expensive Per Task (Human In The Loop, 16 dec 2026) — https://www.linkedin.com/pulse/when-cheaper-per-token-means-more-expensive-task-barr-moses-meoee; AgentsPulse, GPT-6.3 Astra Cost: API Pricing &amp; Real Cost per Task (12 dec 2026) — https://agentspulse.github.io/tutorials/gpt-6-3-astra-cost/
+- Niet herleid: de kosten per taak en indexscores per denkniveau en het aandeel van zeventig procent voor context (metingen van Artificial Analysis, niet bij Artificial Analysis zelf gelezen)
+
+Agents willen winkelen, maar de deur zit vaak dicht
+- Pijler: Pijler 3 · Reimagination
+- Kern: Persoonlijke shoppingagents groeien snel maar lopen vaak vast op retailsites; Amazon sluit agents van derden uit, Walmart opent een eigen toegang en OpenAI halveerde het aantal blokkades op de grootste sites.
+- Bronnen: Forbes, AI Agents Are Trying To Shop. Many Retailers Are Getting In Their Way. (Ron Schmelzer, 16 dec 2026) — https://www.forbes.com/sites/ronschmelzer/2026/12/16/ai-agents-are-trying-to-shop-many-retailers-are-getting-in-their-way/; BrightEdge, Amazon&#x27;s ChatGPT Shopping Citations Fall 96% as It Restricts AI Shopping Agents (16 dec 2026) — https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html; PYMNTS, OpenAI Gets More Websites to Permit AI Agent Access (16 dec 2026) — https://www.pymnts.com/news/artificial-intelligence/2026/openai-gets-more-websites-to-permit-ai-agent-access/; Quartz, AI is making it easier to shop around, threatening retailer loyalty programs (16 dec 2026) — https://qz.com/ai-shopping-retailer-loyalty-mirakl-harris-poll-121626
+- Niet herleid: de Adobe-cijfers over</description>
+<guid isPermaLink="false">ai-briefing-2026-12-17</guid>
+<pubDate>Thu, 17 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=10fF7xu_CMPJRTKZ2jdt8ff1GkOGMI638&amp;export=download&amp;confirm=t" length="12603308" type="audio/mpeg"/>
+<itunes:duration>26:15</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>wo 16 dec 2026 — Waar AI echt landt, shoppende agents en wie de tokenrekening betaalt</title>
 <description>Bronnen van deze aflevering
