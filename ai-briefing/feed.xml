@@ -14,7 +14,48 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Thu, 17 Dec 2026 02:02:54 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 02:03:00 +0000</lastBuildDate>
+<item>
+<title>vr 18 dec 2026 — Leveranciers gewogen, de CEO aan het stuur en governance als code</title>
+<description>Bronnen van deze aflevering
+
+Gartner weegt zes AI-leveranciers
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Gartner beoordeelt Google, Microsoft, AWS, Alibaba Cloud, Anthropic en OpenAI op tien lagen en ziet bij Anthropic en OpenAI sterke modellen maar &quot;existentiële gaten&quot; in governance, integratie en dienstverlening; eerder meldde Gartner dat vijfendertig procent van de organisaties AI beperkt tot een paar productiegebieden.
+- Bronnen: Gartner, Gartner Analyzes AI Capabilities of the World&#x27;s Most Influential AI Frontier Model Vendors (15 dec 2026) — https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-analyzes-ai-capabilities-of-the-worlds-most-influential-ai-frontier-model-vendors; Gartner, Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase (8 dec 2026) — https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase
+- Niet herleid: de scores per laag en leverancier (volledig rapport alleen voor klanten)
+
+BCG: AI is van de CEO geworden
+- Pijler: Pijler 2 · End-to-end rewiring
+- Kern: Volgens BCG noemt bijna drie kwart van de CEO&#x27;s zichzelf de belangrijkste AI-beslisser (dubbel zoveel als een jaar eerder), en zijn leidinggevenden veel zekerder van het slagen van verandering dan medewerkers (72 tegen 49 procent).
+- Bronnen: BCG, Weekly Brief: Looking Ahead After an Extraordinary Year (Christoph Schweizer en Rich Lesser, 16 dec 2026) — https://www.bcg.com/publications
+- Niet herleid: de onderliggende studies (Applied AI Index, onderzoek achter How Change Really Works) zijn niet zelf gelezen
+
+Governance als code, context als cultuur
+- Pijler: Fundament 4 · Institutional intelligence
+- Kern: Charlotte Ledoux stelt dat AI het technische governancewerk grotendeels overneemt, maar dat functionele regels en het vaststellen van definities mensenwerk blijven; beleid moet als controle in code draaien en context moet worden opgeschreven.
+- Bronnen: Charlotte Ledoux, The only Data Governance trend for 2027 (The Data Governance Playbook, 17 dec 2026) — https://thedatagovernanceplaybook.substack.com/p/the-only-data-governance-trend-for
+
+Klanten met een eigen AI
+- Pijler: Pijler 3 · Reimagination + Fundament 4 · Institutional intelligence
+- Kern: Gartner voorspelt dat in 2028 een kwart van de klanten persoonlijke AI inzet voor serviceverzoeken, en dat in 2029 tachtig procent van de serviceleiders last heeft van &quot;Decision Debt&quot;: niet vastgelegde, inconsistente beslissingen.
+- Bronnen: Gartner, Gartner Predicts 25% of Customers Will Use Personal AI to Initiate Service Issues by 2028 (14 dec 2026) — https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-predicts-25-percent-of-customers-will-use-personal-ai-to-initiate-service-issues-by-2028
+
+General Mills: één team voor de AI-shopper
+- Pijler: Pijler 3 · Reimagination + Pijler 2 · End-to-end rewiring
+- Kern: General Mills bundelt marketing, sales, e-commerce, prijsstrategie en consumenteninzicht onder een chief commercial officer, met als argument dat AI-agents meebepalen wat er in winkelmandjes komt.
+- Bronnen: PYMNTS, General Mills Puts One Team in Charge of Winning AI Shoppers (17 dec 2026) — https://www.pymnts.com/news/artificial-intelligence/2026/general-mills-makes-one-team-responsible-winning-ai-shoppers/
+- Niet herleid: de uitspraken van Dana McNabb (transcript van het analistengesprek en persbericht van General Mills niet gelezen); het Adobe-cijfer van 72 procent hogere conversie (persbericht van Adobe niet gelezen)
+
+Claude in alle Office-apps, en de beheerknoppen
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: Claude for Outlook is sinds 17 november algemeen beschikbaar, waarmee Claude in Excel, PowerPoint, Word en Outloo</description>
+<guid isPermaLink="false">ai-briefing-2026-12-18</guid>
+<pubDate>Fri, 18 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1UqVzl2huGBECoZAqwGkENnAfzUGbk9I6&amp;export=download&amp;confirm=t" length="13033580" type="audio/mpeg"/>
+<itunes:duration>27:09</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>do 17 dec 2026 — Een gedeelde kennislaag, wie beslist er, en de kosten per taak</title>
 <description>Bronnen van deze aflevering
