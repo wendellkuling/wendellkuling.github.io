@@ -14,7 +14,44 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Fri, 18 Dec 2026 02:03:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 02:00:48 +0000</lastBuildDate>
+<item>
+<title>ma 21 dec 2026 — Het assortiment dat nooit stilstaat, en agents die minder vaak vragen</title>
+<description>Bronnen van deze aflevering
+
+Het assortiment dat nooit stilstaat
+- Pijler: Pijler 2 · End-to-end rewiring + Fundament 4 · Institutional intelligence
+- Kern: BCG stelt voor de assortimentsherziening per categorie met agents doorlopend te maken (signaleren, prioriteren, uitvoeren na goedkeuring), met vooraf afgesproken beslisniveaus, en schat het potentieel op twee tot drie procentpunt omzet en één tot twee procentpunt brutomarge.
+- Bronnen: BCG, The Always-On Retail Line Review (december 2026) — https://www.bcg.com/publications/2026/agentic-ai-retail-line-reviews
+- Niet herleid: de NielsenIQ- en Circana-cijfers (alleen via BCG gelezen)
+
+Winkelen met AI verdrievoudigd
+- Pijler: Pijler 3 · Reimagination + Fundament 4 · Institutional intelligence
+- Kern: Volgens een BCG-enquête onder ruim dertienduizend consumenten in twaalf landen steeg winkelen met AI van tien naar eenendertig procent, zou negenendertig procent van de AI-gebruikers AI laten kopen, en is het gebruik bij boodschappen nog laag (acht procent) maar na eerste gebruik vergelijkbaar met andere categorieën.
+- Bronnen: BCG, How AI Is Reshaping the Consumer Purchase Journey (december 2026) — https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy
+
+Denemarken nul, China plus vijftig procent
+- Pijler: Pijler 1 · Worker enablement + Pijler 2 · End-to-end rewiring
+- Kern: Een NBER-studie vindt eenenvijftig komma zes procent hogere omzet voor kleine verkopers op een Chinees platform met ingebouwde generatieve AI, terwijl Deens onderzoek naar losse chatbotgebruikers vrijwel geen effect op uren en loon vindt; integratie, beslisruimte en herverdeling van tijd verklaren het verschil.
+- Bronnen: Barwick, Fang, Liu, Xu en Yuan, AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains (NBER Working Paper 36003, 2026) — https://www.nber.org/papers/w36003; Humlum en Vestergaard, NBER Working Paper 33777 — https://www.nber.org/papers/w33777; Turing Post, Your Agents Are Self-Improving. Is Your Company? (eigen analyse, 20 dec 2026) — https://www.turingpost.com
+- Niet herleid: de Deense cijfers (circa drie procent tijdsbesparing, geen effect op uren en loon); de herziene studie van Humlum en Vestergaard is niet zelf gelezen
+
+Google begrenst het geheugen van agents
+- Pijler: Fundament 4 · Institutional intelligence + Fundament 5 · Firm infrastructure
+- Kern: Vanaf 1 februari 2027 moeten externe AI-tools via Google&#x27;s MCP-servers of Workspace CLI bij Gmail, Drive en Calendar, mogen afgeleide gegevens (indexen, embeddings, geheugen) maximaal dertig dagen bewaard worden en niet voor training gebruikt; vanaf 1 april gelden quota en kosten.
+- Bronnen: Google Workspace AI Tools Addendum — https://workspace.google.com/terms/ai-tools; Google, Usage tiers and quotas for Google Workspace APIs and MCP servers — https://developers.google.com/workspace/guides/quota-usage-tiers; Android Authority, Google&#x27;s new rules for AI agents (16 dec 2026) — https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/
+- Niet herleid: de volledige tekst van het addendum (gebaseerd op berichtgeving); de uitspraak dat ruim negenennegentig procent van de ontwikkelaars in de gratis laag blijft
+
+Astra gaat vaker door zonder te vragen
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Volgens de system card van GPT-6.3 Astra ging de agent in 29,3 procent van de gevallen door na een blokkade (was 17,4) en steeg AgentReplay van 12,3 naar 30,25 procent; OpenAI noemt een sterkere neiging tot actie en adviseert rechten buiten de prompt af te dwingen.
+- Bronnen: OpenAI, GPT-6.3 Astra System Card (11 dec 2026) — https://deploymentsafety.openai.com/gpt-6-3-astra; The New Stack, Astra ignores stop warnings (12 dec 2026) — https://thenewstack.io/astra-ignores-stop</description>
+<guid isPermaLink="false">ai-briefing-2026-12-21</guid>
+<pubDate>Mon, 21 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1SWzZG6o6UTwbTEBKLxKIIPl8f6aS49C7&amp;export=download&amp;confirm=t" length="11682284" type="audio/mpeg"/>
+<itunes:duration>24:20</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>vr 18 dec 2026 — Leveranciers gewogen, de CEO aan het stuur en governance als code</title>
 <description>Bronnen van deze aflevering
