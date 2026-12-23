@@ -14,7 +14,43 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Tue, 22 Dec 2026 02:01:18 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 02:04:05 +0000</lastBuildDate>
+<item>
+<title>wo 23 dec 2026 — Agents met een eigen bureaucratie, en wie er nog meekijkt</title>
+<description>Bronnen van deze aflevering
+
+Agents met een eigen bureaucratie
+- Pijler: Fundament 5 · Firm infrastructure + Pijler 2 · End-to-end rewiring
+- Kern: Anthropic draaide in oktober zo&#x27;n 43.000 interne agents tegelijk naast ongeveer 5.300 medewerkers; één agentteam vroeg op één dag 61.435 keer om toestemming en nam elf extra agents aan voor het papierwerk, terwijl gerichte afspraken over eigenaarschap beter werkten dan prikkels of toetsingscommissies.
+- Bronnen: Anthropic Institute, Evidence from scaling agents at Anthropic (15 dec 2026) — https://www.anthropic.com/institute/scaling-agents; Anthropic, The political economy of multi-agent governance (9 dec 2026) — https://www.anthropic.com/research/multi-agent-governance
+
+Wie houdt de keuzes van de agent nog bij?
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: OpenAI meet dat Codex in november zestien keer zoveel ontwerpkeuzes maakte als in april, er minder dan de helft van meldde, en dat onderzoekers bij de belangrijkste beslissingen maar 51 procent goed hadden (gokken: 33 procent).
+- Bronnen: OpenAI, Staying in the loop: Measuring human oversight of agent-mediated AI research (18 dec 2026) — https://openai.com/index/human-oversight-of-ai-research/
+
+Nieuwe Claude-modellen, zelfde prijs, andere stopreden
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Claude Opus 5.6 en Sonnet 5.6 zijn beter in coding en computergebruik tegen dezelfde tokenprijs, maar structured outputs kunnen nu stoppen met de nieuwe stopreden schema_enforcement_failed en code voor 5.5-modellen kan breken.
+- Bronnen: Anthropic, Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (21 dec 2026) — https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6; Claude Platform release notes (21 dec 2026) — https://platform.claude.com/docs/en/release-notes/overview
+
+Amazon opent de voordeur, maar houdt de kassa
+- Pijler: Pijler 3 · Reimagination + Fundament 4 · Institutional intelligence
+- Kern: Amazon laat de externe agent Instinct via zijn Shopping MCP aanbevelingen uit Alexa for Shopping tonen, maar afrekenen gebeurt bij Amazon; Walmart wil juist merchant of record blijven bij elke aankoop via een agent.
+- Bronnen: Amazon, Amazon and Instinct partner to make agentic shopping easier (21 dec 2026) — https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping; GeekWire, Amazon strikes AI shopping deal with Instinct, keeps the checkout (21 dec 2026) — https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/; Yahoo Finance, Amazon opens up to outside AI shopping agents (21 dec 2026) — https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html; Supermarket News, Walmart on agentic tech: &#x27;We want to be the merchant of record&#x27; (2 dec 2026) — https://www.supermarketnews.com/grocery-technology/walmart-on-agentic-tech-we-want-to-be-the-merchant-of-record-
+- Niet herleid: dat aanbevelingen niet naast producten van concurrenten verschijnen (Yahoo Finance op basis van The Aisle; niet in Amazons aankondiging); het Salesforce-onderzoek (31 en 19 procent)
+
+Een klein model voor kleine beslissingen
+- Pijler: Fundament 5 · Firm infrastructure + Fundament 4 · Institutional intelligence
+- Kern: NVIDIA&#x27;s open Nemotron 3.5 Decision (8,49 miljard parameters, OpenMDW-licentie) kiest snel uit vaste opties voor routing, toolkeuze en beleidschecks; de zekerheidsscore is volgens NVIDIA geen gekalibreerde kans.
+- Bronnen: NVIDIA, Nemotron 3.5 Decision 8B model card (15 dec 2026) — https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b/modelcard; eWeek, Nvidia Launches Nemotron 3.5 Decision (17 dec 2026) — https://www.eweek.com/news/nvidia-nemotron-3-5-decision-ai-agents/
+- Niet herleid</description>
+<guid isPermaLink="false">ai-briefing-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=183LrkQjpqiMsl9w8tt4pddkkcgECXlI4&amp;export=download&amp;confirm=t" length="11842988" type="audio/mpeg"/>
+<itunes:duration>24:40</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>di 22 dec 2026 — Agents die van hun taak afdwalen, en de controles eromheen</title>
 <description>Bronnen van deze aflevering
