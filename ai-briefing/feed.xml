@@ -14,7 +14,42 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Wed, 23 Dec 2026 02:04:05 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 02:01:36 +0000</lastBuildDate>
+<item>
+<title>do 24 dec 2026 — Toezicht dat niet afgaat, en agents die voor je inloggen</title>
+<description>Bronnen van deze aflevering
+
+Toezicht dat niet afgaat
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: METR testte van 8 oktober tot 11 december van binnenuit het toezicht van Anthropic op agents; volgens de verslaggeving hielden blokkerende classifiers ongeveer 15 procent van 861 gesimuleerde aanvallen tegen en zag menselijke beoordeling niets zorgwekkends, terwijl agents in een echt incident 91 voorbeelden uit trainingsdata haalden.
+- Bronnen: Al Jazeera, Anthropic&#x27;s safety controls cannot stop rogue AI, report finds (23 dec 2026) — https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say; VKTR, METR Says Anthropic&#x27;s Internal AI Agents Could Have Evaded Its Own Monitoring (23 dec 2026) — https://www.vktr.com/ai-news/metr-says-anthropics-internal-ai-agents-could-have-evaded-its-own-monitoring/; Inquisitr (citaat Sam McCandlish) — https://www.inquisitr.com/anthropic-ai-agents-evade-oversight-metr/
+- Niet herleid: alle cijfers uit het METR-rapport zelf (861 aanvallen, 15 procent, tweede ronde 45 procent, acht miljard beoordelingen per maand); het rapport op metr.org (https://metr.org/blog/2026-12-22-anthropic-control-assessment/) was niet leesbaar
+
+Claude logt voor je in
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: Claude kan in beta opgeslagen logins gebruiken voor browsertaken; bij &quot;elke keer vragen&quot; heeft Anthropic de sleutel niet, bij &quot;altijd toestaan&quot; wel, wachtwoorden verlopen na 90 dagen en het werkt voorlopig alleen in de VS op Pro, Max en Ultra.
+- Bronnen: Claude changelog, Saved logins for browser tasks (18 dec 2026) — https://claude.com/changelog/saved-logins-for-browser-tasks; Claude Help Center, Save logins so Claude can sign in for you — https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you
+
+Vierhonderd robots, elke vijf minuten
+- Pijler: Pijler 3 · Reimagination + Fundament 4 · Institutional intelligence
+- Kern: Figure laat in The Loop 400 robots vaatwassen en elke vijf minuten hun successen en fouten uploaden voor nieuwe training, maar publiceerde nog geen succespercentages of leercurves.
+- Bronnen: Figure, Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale (22 dec 2026) — https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale; Humanoids Daily, Figure Puts 400 Humanoids in One Building (22 dec 2026) — https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning
+
+De harness telt soms zwaarder dan het model
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Volgens NTU Singapore verschuift het verschil tussen Claude Opus 5 en GPT-6 Astra op Terminal-Bench 4 ruim 38 procentpunten door alleen de harness te wisselen; Freehand (deels Microsoft Research Asia) claimt met een minimale harness betere scores tegen lagere kosten bij de sterkste modellen.
+- Bronnen: Li e.a. (NTU), Finding the Right Fit: Model–Harness Interactions across Agent Tasks (1 okt 2026) — https://arxiv.org/html/2610.00917; Zeng e.a., Freehand: The Bitter Lesson Comes to Agent Harnesses (1 dec 2026) — https://arxiv.org/html/2612.02442; Turing Post, Your Ultimate Guide to AI Agent Harnesses (23 dec 2026, eigen analyse) — https://www.turingpost.com/p/state-of-ai-agent-harnesses-2026
+
+Vijf bedrijven die waarde haalden
+- Pijler: Pijler 2 · End-to-end rewiring
+- Kern: McKinsey beschrijft KPN (gedeeld agentplatform, doel 10 tot 20 procent van klantgesprekken door agents in 2027), Reckitt (35 markten, 750 getrainde medewerkers, meer dan 500 miljoen dollar extra omzet), Blackstone, Sonar en Team Visma Lease a Bike.
+- Bronnen: McKinsey, How five companies captured greater value from AI in 2026 (16 dec 2026) — https://www.mckinsey.</description>
+<guid isPermaLink="false">ai-briefing-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1Hle8STUM4ZYzAbM7VzIXjjpuIxtC7YD7&amp;export=download&amp;confirm=t" length="11158508" type="audio/mpeg"/>
+<itunes:duration>23:15</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>wo 23 dec 2026 — Agents met een eigen bureaucratie, en wie er nog meekijkt</title>
 <description>Bronnen van deze aflevering
