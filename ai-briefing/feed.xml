@@ -14,7 +14,42 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Thu, 24 Dec 2026 02:01:36 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 02:09:55 +0000</lastBuildDate>
+<item>
+<title>vr 25 dec 2026 — Valse skills, aanvallers in je testomgeving, en het weekoverzicht</title>
+<description>Bronnen van deze aflevering
+
+Tienduizend valse skills
+- Pijler: Fundament 4 · Institutional intelligence + Fundament 5 · Firm infrastructure
+- Kern: Volgens JFrog stonden er zo&#x27;n tienduizend kwaadaardige skills op skills.sh (3.778 op 33 surge.sh-sites, 6.247 in 488 GitHub-repo&#x27;s), die via niet-geverifieerde installatietellers de ranglijsten domineerden en op Windows een infostealer installeerden; scanners gaven sterk uiteenlopende oordelen en Vercel haalde de bronnen op 21 december uit de ranglijsten.
+- Bronnen: Snyk, LeaderboardCoup: skills.sh malicious agent skills (22 dec 2026) — https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/; Cloud Security Alliance, research note LeaderboardCoup (22 dec 2026) — https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/CSA_research_note_leaderboardcoup_skills_sh_fake_agent_skills_20261222-csa-styled.pdf; The Next Web, JFrog finds fake AI agent skills on skills.sh (21 dec, bijgewerkt 23 dec 2026) — https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer
+- Niet herleid: het oorspronkelijke onderzoek van JFrog (aantallen, scannerresultaten, latere Windows-variant) en het securitybulletin van Vercel konden we niet zelf openen; cijfers komen via Snyk, CSA en The Next Web
+
+Aanvallers kiezen je testomgeving
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Cloudflare meldt 3.000 procent meer oproepen aan zijn incidentteam sinds 1 december en beschrijft aanvallen met agents via testomgevingen, previews en standaardadressen (141 sessies buitgemaakt, 28 GB via één token in tien uur, 7.156 documenten in 24 uur), met als advies inventariseren, actief blokkeren en limieten per token.
+- Bronnen: Cloudflare, Lessons from the front lines: Defending against AI-powered cyber attacks (22 dec 2026) — https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/; Unite.AI, Cloudflare reports AI attack surge targeting non-production systems (22 dec 2026) — https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/
+
+Een goedkoop werkpaard naast de planner
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Moonshot AI&#x27;s Kimi K3.2 Flash kost 0,30/1,20 dollar per miljoen tokens, heeft een miljoen tokens context en is bedoeld als snelle subagent naast het plannende K3.1 Pro; API en open gewichten volgen in de komende weken.
+- Bronnen: Kimi, Introducing Kimi K3.2 Flash (22 dec 2026) — https://www.kimi.com/blog/kimi-k3-2-flash; TechNode, Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips (22 dec 2026) — https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/
+- Niet herleid: benchmarkscores (alleen in een afbeelding op de aankondiging)
+
+Guardrails van een andere leverancier
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Sinds 1 december kan het beleid in Amazon Bedrock AgentCore guardrails van Check Point, Netskope, Prompt Security, Rubrik en Zscaler aanroepen; de controle zit in de gateway buiten de agent en faalt dicht als de leverancier niet reageert.
+- Bronnen: AWS-documentatie, Third-party guardrails in Policy in AgentCore — https://docs.amazonaws.cn/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html; IT Brief Australia, Check Point adds AI agent guards to Amazon Bedrock (2 dec 2026) — https://itbrief.com.au/story/check-point-adds-ai-agent-guards-to-amazon-bedrock
+
+Een AI-auditor voor de AI-labs
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Ruim zeventig auteurs van 27 organisaties, waaronder Anthropic en OpenAI, stellen voor dat AI-agents onafhankelijke menselijke auditors helpen bij onderzoek binnen AI-labs, met vijf minimumeisen (onvervalsbare logs, beschermde toegang, betrouwbare AI-auditors, naloop</description>
+<guid isPermaLink="false">ai-briefing-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1Yeb_r9QBxUI43qSJ_ppQu1gMl40o-Lse&amp;export=download&amp;confirm=t" length="11643692" type="audio/mpeg"/>
+<itunes:duration>24:15</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>do 24 dec 2026 — Toezicht dat niet afgaat, en agents die voor je inloggen</title>
 <description>Bronnen van deze aflevering
