@@ -14,7 +14,38 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Fri, 25 Dec 2026 02:09:55 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 02:01:26 +0000</lastBuildDate>
+<item>
+<title>ma 28 dec 2026 — Kleine modellen, dure onderzoekers en wat er om het model heen zit</title>
+<description>Bronnen van deze aflevering
+
+Kleine modellen lopen elf maanden achter
+- Pijler: Fundament 5 · Firm infrastructure + Fundament 4 · Institutional intelligence
+- Kern: Volgens Epoch AI halen open modellen onder 40 miljard parameters (passend op een MacBook Pro met 48 GB) gemiddeld 11,2 maanden later het frontier-niveau op de Epoch Capabilities Index; op coding en STEM is de achterstand 5 à 7 maanden, op feitenkennis (SimpleQA Verified) circa 28 maanden, waarbij modelgrootte zo&#x27;n 73 procent van de verschillen in feitenkennis verklaart.
+- Bronnen: Epoch AI (Avery Yen), Laptop-sized open models trail the frontier (22 dec 2026) — https://epoch.ai/data-insights/laptop-open-models-eci-gap; Tech Times, Local AI models code within months of the frontier but recall facts like 28-month-old ones (24 dec 2026) — https://www.techtimes.com/articles/332960/20261224/local-ai-models-code-within-months-frontier-recall-facts-like-28-month-old-ones-epoch-finds.htm
+
+Agents die zelf een model fijnslijpen
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Thinking Machines Lab&#x27;s TinkerBench (20 taken, met Proximal, 250 dollar budget per poging, zonder internet) laat zien dat de beste agents een open model gemiddeld 30 procent beter maken op een taak, waarna dat model de taak doet voor ongeveer 1 procent van de inferentiekosten van een frontier-model (10 tot 218 keer goedkoper); GPT-6.3 Astra scoort 31,4, Fable 5.2 28,7 en Opus 5.5 26,9.
+- Bronnen: Thinking Machines Lab, TinkerBench (18 dec 2026) — https://thinkingmachines.ai/news/tinkerbench/; RuntimeWire, TinkerBench ranks GPT-6.3 Astra first on agent fine-tuning (20 dec 2026) — https://runtimewire.com/article/thinking-machines-lab-s-tinkerbench-ranks-gpt-6-3-astra-first-on-agent-fine
+- Niet herleid: de tien niet-openbare taken van de benchmark zijn niet onafhankelijk te controleren
+
+Zeshonderd dollar per onderzoeker per dag
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: OpenAI&#x27;s bijgewerkte rapport Research acceleration: the jagged frontier (23 dec 2026) voegt zeven niet-uitgebrachte interne modellen toe (ongeveer 22 punten capaciteitsgroei in 2026 tegen 9 in 2025), meldt agent-succes op onderzoekstaken van 2-4 uur van 23 naar 46 procent en van 4-8 uur van 13 naar 35 procent, en een mediaan inferentieverbruik van meer dan 600 dollar per onderzoeker per dag (90e percentiel: meer dan 7.000 dollar) tegen API-prijzen.
+- Bronnen: Dealroom, OpenAI reports 22-point capability jump in 2026, citing seven hidden models (25 dec 2026) — https://dealroom.co/news/184877-openai-reports-22-point-capability-jump-in-2026-citing-seven-hidden-mode/; Crypto Briefing, OpenAI reveals seven unpublished internal models in research acceleration update (23 dec 2026) — https://cryptobriefing.com/openai-seven-unpublished-internal-models/; OpenAI, Research acceleration: The jagged frontier — https://openai.com/index/research-acceleration-jagged-frontier/
+- Niet herleid: de OpenAI-pagina zelf konden we niet openen; alle cijfers (capaciteitsindex, slagingspercentages, 600 en 7.000 dollar per dag, 44 procent lagere kosten, 2,83 keer meer experimenten) komen via Dealroom en Crypto Briefing
+
+Projecten die elkaar berichten sturen
+- Pijler: Pijler 1 · Worker enablement + Fundament 4 · Institutional intelligence
+- Kern: Sinds 22 december (bèta) kunnen Claude Code Projects elkaar berichten sturen; elk project houdt eigen context, de eerste uitgaande boodschap wordt eerst getoond (eenmalig toestaan, altijd toestaan, weigeren), uitzetten kan per project, het werkt alleen tussen projecten van dezelfde gebruiker en is beschikbaar op Pro, Max en Ultra, nog niet op Team en Enterprise.
+- Bronnen: Digital Trends, Claude just saved you the trouble of playing messenger between projects (23 dec 2026) — https://www.d</description>
+<guid isPermaLink="false">ai-briefing-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1M5HtzZZsjvvl_VVpiT-q9CV17qXfPw7D&amp;export=download&amp;confirm=t" length="11624300" type="audio/mpeg"/>
+<itunes:duration>24:13</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>vr 25 dec 2026 — Valse skills, aanvallers in je testomgeving, en het weekoverzicht</title>
 <description>Bronnen van deze aflevering
