@@ -14,7 +14,38 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Mon, 28 Dec 2026 02:01:26 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 02:01:18 +0000</lastBuildDate>
+<item>
+<title>di 29 dec 2026 — Meer code, weinig releases, en een app live vanuit de chat</title>
+<description>Bronnen van deze aflevering
+
+Schrijven is niet opleveren
+- Pijler: Pijler 1 · Worker enablement + Pijler 2 · End-to-end rewiring
+- Kern: Demirer, Musolff en Yang (NBER w35275) vinden bij meer dan 100.000 GitHub-ontwikkelaars dat autocomplete, interactieve en autonome coding agents het aantal commits met 40, 140 en 180 procent verhogen, maar dat het effect van autonome agents zakt naar 50 procent voor projecten en 30 procent voor releases (zwakste-schakelhypothese, substitutie-elasticiteit 0,25); DeepLearning.AI beschrijft in zijn jaaroverzicht de opkomst van software factories (Uber meer dan 70 procent agent-PR&#x27;s, tienvoudige belasting van de build- en releasesystemen bij OpenAI, HumanLayer dat zijn code herschreef).
+- Bronnen: NBER Working Paper 35275, Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools — https://www.nber.org/papers/w35275; DeepLearning.AI, The Batch: 2026 in Review (27 dec 2026, eigen analyse) — https://www.deeplearning.ai/the-batch/
+- Niet herleid: de volledige paper en de VoxEU-column konden we niet openen (alleen de samenvatting); de cijfers over Uber, OpenAI en HumanLayer komen uit het jaaroverzicht van DeepLearning.AI, niet uit de oorspronkelijke publicaties
+
+Beslismodellen: het snelle denken
+- Pijler: Fundament 5 · Firm infrastructure + Fundament 4 · Institutional intelligence
+- Kern: DeepLearning.AI noemt beslismodellen (snelle, goedkope modellen voor classificeren en routeren, getraind op gekalibreerde beslissingen) een van de verhalen van 2026, beginnend bij TypeSafe AI&#x27;s Jev, dat volgens Vals.ai op een kleine afgebakende taak GPT-6 Astra evenaarde tot 194 keer sneller en voor zo weinig als 1/498e van de kosten, gevolgd door open modellen en varianten van Cloudflare, Grafana, PostHog, Gong, OpenAI, Google, AWS, Microsoft en Perplexity.
+- Bronnen: DeepLearning.AI, The Batch: 2026 in Review — Decision Models Take Off (27 dec 2026, eigen analyse) — https://www.deeplearning.ai/the-batch/
+- Niet herleid: de evaluatie van Vals.ai en de aankondiging van TypeSafe AI hebben we niet zelf gelezen
+
+Een app live vanuit de chat
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: Antigravity Apps zet vanuit een chatprompt een webapp live op Cloud Run met Firestore en Firebase Authentication (Google Sign-In); op de Starter Tier tot tien gratis apps zonder creditcard, upgrade ter plekke naar betaald Google Cloud; alleen in Remote Agents, met een persoonlijk account op Google AI Pro of Ultra (geen werk- of schoolaccounts) en zonder beschreven beheer voor organisaties.
+- Bronnen: Google Antigravity documentatie, Deploy and host apps — https://antigravity.google/docs/apps/
+
+Gemini helpt niet meer met kraken
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Google DeepMind kondigde op 27 december safeguards aan in Gemini Carbon en Neon tegen het breken van veelgebruikte cryptografie en het verzwakken van de onderliggende aannames, met een explicieter verbod in het gebruiksbeleid; overzetten naar post-quantum cryptografie, defensief securitywerk, onderwijs en het controleren van wiskundige bewijzen blijven toegestaan; dit volgt op de gezamenlijke verklaring van Anthropic en OpenAI en de oproep van Amerikaanse diensten om sneller naar post-quantum versleuteling over te stappen.
+- Bronnen: Google DeepMind, Dedicated cryptanalysis safeguards for Gemini — https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/; Anthropic, Joint statement from Anthropic and OpenAI on recent advances in cryptography (5 dec 2026) — https://www.anthropic.com/news/joint-statement-cryptography; TechCrunch, Google says it&#x27;s adding guardrails to prevent Gemini from weakening cryptography (27 dec 2026) — https://techcrunch.com/2026/12/27/google-says-its-adding-gu</description>
+<guid isPermaLink="false">ai-briefing-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1E3C1L-01TRICn8i7WjSRBwzqxjtCiED5&amp;export=download&amp;confirm=t" length="11761964" type="audio/mpeg"/>
+<itunes:duration>24:30</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>ma 28 dec 2026 — Kleine modellen, dure onderzoekers en wat er om het model heen zit</title>
 <description>Bronnen van deze aflevering
