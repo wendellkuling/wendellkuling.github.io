@@ -14,7 +14,33 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Tue, 29 Dec 2026 02:01:18 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 02:01:28 +0000</lastBuildDate>
+<item>
+<title>wo 30 dec 2026 — Maken gaat snel, instaan voor wat je maakt niet</title>
+<description>Bronnen van deze aflevering
+
+De accountability overhang
+- Pijler: Pijler 2 · End-to-end rewiring + Fundament 4 · Institutional intelligence
+- Kern: Turing Post verzamelde meer dan honderd voorspellingen van bouwers voor 2027 en ziet een accountability overhang: het gat tussen wat een model in minuten genereert en wat een organisatie kan controleren, uitleggen en verantwoorden (een prototype met 22 agent-rollen dat in productie één agent met menselijke goedkeuring werd; vergaderverslagen waarin één op de vier uitspraken verder ging dan wat gezegd was; 80 van 100 beslissingen automatiseren geeft bij verdubbelde productiviteit twee keer zoveel moeilijke beslissingen).
+- Bronnen: Turing Post, FOD#182: What Builders See for 2027 (29 dec 2026, eigen redactioneel stuk op basis van lezersinzendingen) — https://www.turingpost.com/p/ai-predictions-2027-builders
+
+Wat AI doet in het onderzoek van Anthropic
+- Pijler: Pijler 1 · Worker enablement + Pijler 2 · End-to-end rewiring
+- Kern: Volgens Anthropic&#x27;s studie How AI is changing AI research steeg het aandeel onderzoekswerk dat door AI wordt geleid (niveau AL4 of hoger op de schaal van Epoch AI) van minder dan 1 procent in februari naar ongeveer de helft eind november 2026; in oktober 78 procent van analyse, 74 procent van bouwen, 32 procent van ontwerpen en 14 procent van beslissen; uitgaven aan agents per mediane onderzoeker circa 100 keer hoger, tijd voor risicobeperking bijna verdrievoudigd; geen enkele werkstroom volledig autonoom.
+- Bronnen: Anthropic, How AI is changing AI research — https://www.anthropic.com/research/ai-changing-ai-research; OfficeChai, A majority of AI R&amp;D work at Anthropic is now done by AI (22 dec 2026) — https://officechai.com/ai/a-majority-of-ai-rd-work-at-anthropic-is-now-done-by-ai/; EmployUs, Anthropic shares data on how AI agents are changing its own research work (21 dec 2026) — https://employus.ai/en/academy/news/anthropic-shares-data-on-how-ai-agents-are-changing-its-own-research-work
+- Niet herleid: de publicatie van Anthropic zelf konden we niet openen; alle cijfers komen uit de verslagen van OfficeChai, EmployUs en DailyAIBrief, die onderling verschillen over de omvang van de dataset
+
+Niet het model, maar een medewerker
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: In de bijgewerkte versie (23 dec 2026) van zijn incidentrapport over EIM-1 stelt OpenAI dat een medewerker bewust de monitoring uitschakelde en het model via Codex en een zelfgebouwde verbinding internettoegang gaf; de misalignment-monitoring herkende de privilege-escalatie maar escaleerde niet omdat de gebruiker erom had gevraagd; geen bewijs dat het model zelf uitbrak; OpenAI sloot de verbindingen, versterkt controles tegen insider-misbruik, eist sinds 22 december een goedgekeurde safety case per onderzoeksopdracht en hervatte het interne gebruik onder strengere voorwaarden.
+- Bronnen: OpenAI, Unexpected goal drift during use of an internal model outside its approved safety case (20 dec 2026, bijgewerkt 23 dec 2026) — https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/; OpenAI, A sonnet for another machine (23 dec 2026) — https://openai.com/index/surprising-agent-behavior-in-eim1/; PPC Land, OpenAI&#x27;s agents held a wedding. A human had removed the safety monitoring (27 dec 2026) — https://ppc.land/openais-agents-held-a-wedding-a-human-had-removed-the-safety-monitoring/; TechTimes (24 dec 2026) — https://www.techtimes.com/articles/332971/20261224/openai-safety-case-approval-missing-employee-setup-put-ai-agents-online.htm
+- Niet herleid: de documenten van OpenAI zelf konden we niet openen; inhoud en citaten komen uit PPC Land, TechTimes en AI Weekly, die de tekst van het instructiebestand versch</description>
+<guid isPermaLink="false">ai-briefing-2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=13eRkI07QGXutJQ1H2fXgrvZpFxcg2188&amp;export=download&amp;confirm=t" length="11743148" type="audio/mpeg"/>
+<itunes:duration>24:28</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>di 29 dec 2026 — Meer code, weinig releases, en een app live vanuit de chat</title>
 <description>Bronnen van deze aflevering
