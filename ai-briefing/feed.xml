@@ -14,7 +14,38 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Wed, 30 Dec 2026 02:01:28 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 01:55:39 +0000</lastBuildDate>
+<item>
+<title>do 31 dec 2026 — Wie mag wat, wie leest het nog, en wie draait de agent terug?</title>
+<description>Bronnen van deze aflevering
+
+Morgen gaat de RAISE Act in
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: De RAISE Act van New York gaat op 1 januari 2027 in: ontwikkelaars van frontier-modellen (meer dan 10^26 rekenoperaties; zwaarste plichten bij meer dan 500 miljoen dollar omzet) publiceren een veiligheidsraamwerk en transparantierapporten en melden ernstige veiligheidsincidenten binnen 72 uur bij een nieuw bureau binnen het NY Department of Financial Services (24 uur bij direct gevaar), met boetes tot 1 miljoen dollar (eerste) en 3 miljoen dollar (volgende overtredingen); bedrijven die modellen alleen gebruiken vallen er niet onder.
+- Bronnen: Wiley, New York Finalizes RAISE Act for Frontier AI Models; Law Takes Effect January 1, 2027 (3 apr 2026) — https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027; Davis Wright Tremaine, NY Overhauls Transparency and Governance Requirements for Frontier AI Developers (14 apr 2026) — https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2026/04/ny-overhauls-frontier-ai-transparency-law
+- Niet herleid: de wettekst (S8828) zelf hebben we niet gelezen; de kantoren verschillen over wie handhaaft (Attorney General of DFS)
+
+Agents met dezelfde sleutels als mensen
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: In een door Gather voor Ory uitgevoerde enquête (101 tech- en securitybeslissers, vooral VS en Canada, november 2026) zegt 47 procent dat agents dezelfde of meer toegang hebben dan mensen; van die groep mist 51 procent minstens één van vijf controlevermogens (wie, namens wie, waarom, reconstructie, direct stoppen) tegen 24 procent bij smallere rechten; 81 procent hield het afgelopen jaar minstens één agent tegen om security- of compliance-redenen; slechts 2 procent noemt het IAM-team eigenaar.
+- Bronnen: Ory, The AI Agent Axis of Excessive Permissions — https://www.ory.com/learn/the-ai-agent-axis-of-excessive-permissions; Help Net Security, Companies give AI agents human-level access, often without a key security control (28 dec 2026) — https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/; Ory-persbericht via Cybersecurity Insiders (20 dec 2026) — https://www.cybersecurity-insiders.com/ai-agents-with-human-level-permissions-face-more-than-twice-the-rate-of-security-control-gaps-ory-research-finds/
+- Niet herleid: het rapport op de site van Ory zelf hebben we niet geopend; cijfers komen uit de berichtgeving en het persbericht
+
+Tests halen is niet hetzelfde als mergebare code
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: Snorkel&#x27;s Senior SWE-bench (100 taken uit echte pull requests in 12 repositories, met onderbepaalde opdrachten) beoordeelt agents op gedragstests én codekwaliteit; volgens het paper haalt de beste configuratie 60,7 procent op correctheid maar 34,6 procent inclusief kwaliteit, en wordt ongeveer de helft van de taken door geen agent netjes opgelost.
+- Bronnen: Snorkel AI, Senior SWE-bench: evaluating coding agents like senior engineers — https://snorkel.ai/blog/senior-swe-bench-evaluating-coding-agents-like-senior-engineers/; Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers (arXiv) — https://arxiv.org/html/2612.35119v1; Let&#x27;s Data Science, Senior SWE-bench Shows Coding Agents Top Out at 34.6% Overall (28 dec 2026) — https://letsdatascience.com/news/senior-swe-bench-shows-coding-agents-top-out-at-346-overall-e05f08c8
+- Niet herleid: de cijfers 60,7 en 34,6 procent komen uit het verslag van Let&#x27;s Data Science; het paper zelf hebben we niet geopend
+
+Stoppen met code lezen, maar niet zomaar
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: Luca Rossi voorspelt dat gezonde engineeringteams</description>
+<guid isPermaLink="false">ai-briefing-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=12IZ34s2FdayJQy0CUyN7QLPtphAcxXnv&amp;export=download&amp;confirm=t" length="11429804" type="audio/mpeg"/>
+<itunes:duration>23:49</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>wo 30 dec 2026 — Maken gaat snel, instaan voor wat je maakt niet</title>
 <description>Bronnen van deze aflevering
