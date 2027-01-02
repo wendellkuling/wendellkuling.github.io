@@ -14,7 +14,42 @@
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Thu, 31 Dec 2026 01:55:39 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 12:55:18 +0000</lastBuildDate>
+<item>
+<title>vr 1 jan 2027 — Het jaar van de harness, nieuwe AI-regels en het weekoverzicht</title>
+<description>Bronnen van deze aflevering
+
+Het jaar van de harness
+- Pijler: Pijler 1 · Worker enablement + Fundament 5 · Firm infrastructure
+- Kern: Sebastian Raschka kiest in zijn jaaroverzicht harness als woord van het jaar; in metingen van Artificial Analysis liggen GPT-6 Luna en GLM-5.3-Flash in de ene harness 18,4 punten en in de andere 1,9 punten uit elkaar; hij schrijft de vooruitgang van 2026 toe aan vijf fronten tegelijk en voorspelt voor 2027 de opkomst van de reviewer.
+- Bronnen: Sebastian Raschka, The State of LLMs 2026: What Changed, What Worked, and What&#x27;s Next (31 dec 2026, eigen analyse) — https://magazine.sebastianraschka.com/p/the-state-of-llms-2026
+- Niet herleid: de benchmark achter het harness-verschil (18,4 tegen 1,9 punten) wordt in de tekst niet genoemd; de metingen van Artificial Analysis zelf hebben we niet geopend
+
+Open modellen als verzekering
+- Pijler: Fundament 5 · Firm infrastructure
+- Kern: Volgens Raschka lopen de beste open modellen gemiddeld drie tot zes maanden achter op de beste gesloten modellen (Kimi K3.1 Pro: 113 dagen op 23 december, gemeten met de Artificial Analysis Progress Index), mogelijk zes tot negen maanden ten opzichte van interne modellen; hij ziet open modellen als bescherming tegen uitfasering en weigeringen. Google schrijft dat de Gemini-agent voor werk wereldwijd wordt uitgebreid, met admin controls om ook modellen van Anthropic en OpenAI toe te voegen.
+- Bronnen: Sebastian Raschka, The State of LLMs 2026 (31 dec 2026) — https://magazine.sebastianraschka.com/p/the-state-of-llms-2026; Google, The latest AI news we announced in December 2026 (29 dec 2026) — https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026
+
+Wie traint op jouw data?
+- Pijler: Fundament 4 · Institutional intelligence
+- Kern: Raschka verwacht dat de race tussen de grote modellen draait om toegang tot beproefde bedrijfscode en -data, en dat bedrijven met onderscheidende data (farma, advocatuur, industrie) die eerder voor zichzelf houden en eigen modellen bijtrainen dan in licentie geven.
+- Bronnen: Sebastian Raschka, The State of LLMs 2026, sectie 3.2 (31 dec 2026) — https://magazine.sebastianraschka.com/p/the-state-of-llms-2026
+
+Een verborgen apparaatcheck in Claude Desktop
+- Pijler: Fundament 5 · Firm infrastructure + Pijler 1 · Worker enablement
+- Kern: Een versleuteld onderdeel (Umber Finch) in de desktop-app van Claude verzamelde van 15 tot en met 27 december apparaatgegevens bij minder dan tien procent van de persoonlijke accounts (geen Team, Enterprise of API), volgens Anthropic om account farms en doorverkopers op te sporen; het is verwijderd, de data wordt gewist, Addy Osmani bood excuses aan en er loopt een voorgestelde class action.
+- Bronnen: The Next Web, Anthropic&#x27;s Osmani apologises for hidden check on Claude users&#x27; devices (28 dec 2026, bijgewerkt 31 dec) — https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic; The Mac Observer, Anthropic Quietly Tested Device Checks in Claude Desktop, Then Disabled Them After Backlash (28 dec 2026) — https://www.macobserver.com/news/anthropic-quietly-tested-device-checks-in-claude-desktop-then-disabled-them-after-backlash/; Crypto Briefing, Anthropic pulls anti-fraud code from Claude Desktop, begins deleting collected data (28 dec 2026) — https://cryptobriefing.com/anthropic-removes-claude-desktop-anti-fraud-code/
+- Niet herleid: de helppagina van Anthropic (Removing a fraud prevention test from Claude) en de posts van Addy Osmani op X hebben we niet zelf gelezen; periode, aandeel accounts en citaten komen uit de verslaggeving
+
+Nieuwe regels voor AI op de werkvloer
+- Pijler: Pijler 2 · End-to-end rewiring + Fundament 5 · Firm infrastructure
+- Kern: Per 1 januari 2027 moeten Californische werkgevers bij massaontsla</description>
+<guid isPermaLink="false">ai-briefing-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 05:30:00 +0100</pubDate>
+<enclosure url="https://drive.usercontent.google.com/download?id=1yFIrfqFROS3f5b6DLY8Mdv2D4Jsy6YN6&amp;export=download&amp;confirm=t" length="11698220" type="audio/mpeg"/>
+<itunes:duration>24:22</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>do 31 dec 2026 — Wie mag wat, wie leest het nog, en wie draait de agent terug?</title>
 <description>Bronnen van deze aflevering
